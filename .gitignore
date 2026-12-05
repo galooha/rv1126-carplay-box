@@ -1,0 +1,34 @@
+# KiCad lock, backup, cache, and local user state files
+*.lck
+~*
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.bak
+*.bck
+*.000
+*-cache.lib
+*-rescue.*
+
+# Generated outputs and reports
+*.net
+*.xml
+*.rpt
+*.erc
+*.drc
+*.dsn
+*.ses
+*.rules
+*.csv
+*.pos
+*.gbr
+*.gbrjob
+*.drl
+
+# Editor / local history / OS junk
+.history/
+.DS_Store
+Thumbs.db
+
+# Large local vendor datasheets & SDK reference packages (~650MB)
+doc/
