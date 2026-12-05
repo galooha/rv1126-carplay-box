@@ -9032,7 +9032,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "79e9e0b8-5e9d-4c1b-8627-d604a4863997")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR03"
 			(at 381 173.355 0)
 			(hide yes)
 			(effects
@@ -9079,7 +9079,7 @@
 		(instances
 			(project "demo2"
 				(path "/2e3b08ff-ad1c-4bd4-ac93-80940af41abe/28e08092-ac1a-46d9-9e56-09f24b3a0584"
-					(reference "#PWR01")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -9093,7 +9093,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "655a06a0-3b85-4b19-8303-4aa354119a98")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR04"
 			(at 381 186.055 0)
 			(hide yes)
 			(effects
@@ -9140,7 +9140,7 @@
 		(instances
 			(project "demo2"
 				(path "/2e3b08ff-ad1c-4bd4-ac93-80940af41abe/28e08092-ac1a-46d9-9e56-09f24b3a0584"
-					(reference "#PWR02")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
