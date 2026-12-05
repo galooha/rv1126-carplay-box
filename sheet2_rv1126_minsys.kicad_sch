@@ -9310,6 +9310,34 @@
 		(at 313.69 340.36)
 		(uuid "d078c897-c225-443c-a0b2-1834dae85b5b")
 	)
+	(no_connect
+		(at 313.69 396.24)
+		(uuid "365bd6e7-c764-42d1-94ae-b3415b02e674")
+	)
+	(no_connect
+		(at 252.73 450.85)
+		(uuid "0086e8f0-c672-4cce-9fc3-f3534a1e1121")
+	)
+	(no_connect
+		(at 252.73 400.05)
+		(uuid "bc3433e1-4e4b-4b01-acf3-747bd62a9e64")
+	)
+	(no_connect
+		(at 252.73 359.41)
+		(uuid "9b422f5e-4eb9-4737-84d1-392b4ad4c580")
+	)
+	(no_connect
+		(at 313.69 353.06)
+		(uuid "316588ab-7f0d-41db-9480-473a50f85caf")
+	)
+	(no_connect
+		(at 313.69 398.78)
+		(uuid "5fb51c7a-bffc-4ba5-ba7b-b37ed7bb6295")
+	)
+	(no_connect
+		(at 252.73 349.25)
+		(uuid "4bbbf0e4-03a5-40ed-8a8b-fbd1cfb7b40f")
+	)
 	(wire
 		(pts
 			(xy 299.72 133.35)
@@ -11927,55 +11955,6 @@
 			(xy 153.67 440.69)
 		)
 		(uuid "b9be37da-c1e3-4a91-a3f7-1d2c34333a7d")
-	)
-	(wire
-		(pts
-			(xy 313.69 396.24)
-			(xy 316.23 396.24)
-		)
-		(uuid "ac3b0a1e-a631-4003-8734-3dceafbe6a1e")
-	)
-	(wire
-		(pts
-			(xy 252.73 450.85)
-			(xy 250.19 450.85)
-		)
-		(uuid "3f37b08c-6a50-4e5a-af0e-96715e6d9487")
-	)
-	(wire
-		(pts
-			(xy 252.73 400.05)
-			(xy 250.19 400.05)
-		)
-		(uuid "81f3f88e-b147-405c-ac61-fdfe7e2667fb")
-	)
-	(wire
-		(pts
-			(xy 252.73 359.41)
-			(xy 250.19 359.41)
-		)
-		(uuid "dbea585c-8358-4cd4-b705-ea7289e45d4b")
-	)
-	(wire
-		(pts
-			(xy 313.69 353.06)
-			(xy 316.23 353.06)
-		)
-		(uuid "daab052f-ce43-40f6-b0b6-da1a4aa18ffc")
-	)
-	(wire
-		(pts
-			(xy 313.69 398.78)
-			(xy 316.23 398.78)
-		)
-		(uuid "45f1b7f5-1684-4c91-83e8-eee20be72363")
-	)
-	(wire
-		(pts
-			(xy 252.73 349.25)
-			(xy 250.19 349.25)
-		)
-		(uuid "0b3d1824-fa7b-4652-8643-b15bf8afa89c")
 	)
 	(wire
 		(pts
@@ -16242,83 +16221,6 @@
 			(justify left)
 		)
 		(uuid "829fbf78-4aa8-480a-8754-e18bbf326add")
-	)
-	(global_label "SDMMC0_D0"
-		(shape input)
-		(at 316.23 396.24 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "59635dd2-8241-4ce5-8807-f36969a71b31")
-	)
-	(global_label "SDMMC0_D1"
-		(shape input)
-		(at 250.19 450.85 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "aa32c14d-c583-4ac6-8e50-5d34732b7d5c")
-	)
-	(global_label "SDMMC0_D2"
-		(shape input)
-		(at 250.19 400.05 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f6aabf4a-159c-4f2e-9af6-6e837288df42")
-	)
-	(global_label "SDMMC0_D3"
-		(shape input)
-		(at 250.19 359.41 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c078dc2e-902d-46bf-8f96-2e898acc9a7e")
-	)
-	(global_label "SDMMC0_CLK"
-		(shape input)
-		(at 316.23 353.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0c21eeb3-256d-454e-a062-636fef06d53f")
-	)
-	(global_label "SDMMC0_CMD"
-		(shape input)
-		(at 316.23 398.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "44992d99-2cda-4098-a7a3-1a9197ba80b2")
-	)
-	(global_label "SDMMC0_DET"
-		(shape input)
-		(at 250.19 349.25 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3787cc70-f109-4e58-afdc-82f652287eb8")
 	)
 	(global_label "WIFI_SDIO_CLK"
 		(shape input)
