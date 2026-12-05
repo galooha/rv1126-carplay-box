@@ -10786,7 +10786,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_6.3x6.3_H3"
+		(property "Footprint" "Inductor_SMD:L_Sunlord_SWPA4020S"
 			(at 317.5 66.04 0)
 			(hide yes)
 			(effects
