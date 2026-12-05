@@ -4726,6 +4726,203 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "jlc_parts:U-G-04DD-W-4"
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "USB"
+				(id 0)
+				(at 0 16.51 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "U-G-04DD-W-4"
+				(id 1)
+				(at 0 -16.51 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "jlc_parts:USB-TH_U-G-04DD-W-4"
+				(id 2)
+				(at 0 -19.05 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/USB-Connectors_Korean-Hroparts-Elec-U-G-04DD-W-4_C879731.html"
+				(id 3)
+				(at 0 -21.59 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide
+				)
+			)
+			(property "Manufacturer" "韩国韩荣"
+				(id 4)
+				(at 0 -24.13 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide
+				)
+			)
+			(property "MPN" "U-G-04DD-W-4"
+				(id 5)
+				(at 0 -26.67 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide
+				)
+			)
+			(property "LCSC Part" "C879731"
+				(id 6)
+				(at 0 -29.21 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide
+				)
+			)
+			(property "ki_keywords" "USB Connectors"
+				(id 8)
+				(at 0 -31.75 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide
+				)
+			)
+			(symbol "U-G-04DD-W-4_0_1"
+				(rectangle
+					(start -7.62 6.35)
+					(end 2.54 -6.35)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 7.62 3.81 180)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 1.27 180)
+					(length 5.08)
+					(name "D-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -1.27 180)
+					(length 5.08)
+					(name "D+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -3.81 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -11.43 90)
+					(length 5.08)
+					(name "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 11.43 270)
+					(length 5.08)
+					(name "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 	)
 	(no_connect
 		(at 346.71 223.52)
@@ -4812,12 +5009,12 @@
 		(uuid "f795de30-6c01-43b9-ae27-78b3d5293f36")
 	)
 	(no_connect
-		(at 63.5 73.66)
-		(uuid "59acc610-241b-4929-9d63-253f846d4846")
+		(at 63.5 72.39)
+		(uuid "21dd7199-4e40-400e-89ce-8b2704c98891")
 	)
 	(no_connect
-		(at 63.5 76.2)
-		(uuid "7e992b97-13a4-4955-b2b2-519f7353662e")
+		(at 63.5 74.93)
+		(uuid "bbcd7997-7eb4-4135-9b29-76880b79d606")
 	)
 	(wire
 		(pts
@@ -6620,24 +6817,10 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 68.58)
-			(xy 66.04 68.58)
-		)
-		(uuid "ae739b73-da78-4ce3-ade9-1b881c2af834")
-	)
-	(wire
-		(pts
 			(xy 81.28 58.42)
 			(xy 81.28 60.96)
 		)
 		(uuid "4e434984-7191-4fc9-95e0-f469062ec34d")
-	)
-	(wire
-		(pts
-			(xy 63.5 210.82)
-			(xy 66.04 210.82)
-		)
-		(uuid "375a9543-60b0-49de-9151-aae3c83c2cdb")
 	)
 	(wire
 		(pts
@@ -6648,45 +6831,73 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 218.44)
-			(xy 66.04 218.44)
+			(xy 63.5 69.85)
+			(xy 66.04 69.85)
 		)
-		(uuid "e6c827f8-94a7-4f34-b8db-2eb6a6e6001d")
+		(uuid "14e421a3-bfe0-4595-9fb4-527e2b4da0ef")
 	)
 	(wire
 		(pts
-			(xy 63.5 215.9)
-			(xy 66.04 215.9)
+			(xy 63.5 212.09)
+			(xy 66.04 212.09)
 		)
-		(uuid "444620f4-fc66-44a1-a4f4-565a23bcad88")
+		(uuid "f4ac3e95-4326-47c6-8c18-fffbcfe6c492")
 	)
 	(wire
 		(pts
-			(xy 55.88 83.82)
-			(xy 55.88 86.36)
+			(xy 63.5 214.63)
+			(xy 66.04 214.63)
 		)
-		(uuid "f9dcd31a-69c8-41c2-9a2d-ed499e34c37f")
+		(uuid "22089095-03c1-4251-b82c-be67781de4a4")
 	)
 	(wire
 		(pts
-			(xy 53.34 83.82)
-			(xy 53.34 86.36)
+			(xy 63.5 217.17)
+			(xy 66.04 217.17)
 		)
-		(uuid "23bf7cfa-2c67-496e-a9d5-d1568565ae46")
+		(uuid "7c4f7cba-b335-421f-9bc8-fe709af2e0ff")
 	)
 	(wire
 		(pts
-			(xy 55.88 226.06)
-			(xy 55.88 228.6)
+			(xy 63.5 77.47)
+			(xy 66.04 77.47)
 		)
-		(uuid "d38d0905-dc18-446a-b422-e7a319178d7c")
+		(uuid "f40b675b-227c-4d37-8129-2fa527f5be15")
 	)
 	(wire
 		(pts
-			(xy 53.34 226.06)
-			(xy 53.34 228.6)
+			(xy 50.8 85.09)
+			(xy 50.8 87.63)
 		)
-		(uuid "dab2b1e0-b0e3-4d9f-bce6-1f8f1149c076")
+		(uuid "9ea4b65d-5fc9-44db-8692-0e6d32a7f1e8")
+	)
+	(wire
+		(pts
+			(xy 50.8 62.23)
+			(xy 50.8 59.69)
+		)
+		(uuid "5cf05246-75a0-46bd-b4e2-0c6c0c7cff14")
+	)
+	(wire
+		(pts
+			(xy 63.5 219.71)
+			(xy 66.04 219.71)
+		)
+		(uuid "e1a69b0e-2cfe-4441-a3f1-3fbe3efbaff5")
+	)
+	(wire
+		(pts
+			(xy 50.8 227.33)
+			(xy 50.8 229.87)
+		)
+		(uuid "c481e49e-4fe0-4d20-9880-9836c7fe1f9b")
+	)
+	(wire
+		(pts
+			(xy 50.8 204.47)
+			(xy 50.8 201.93)
+		)
+		(uuid "937e3b74-2689-4ff1-a36f-50f35fd0e5f3")
 	)
 	(text "ZONE 3A: External 5V->3.3V Buck (SY8089AAAC >=2A, Vfb=0.6V, 45.3k/10k -> VCC_3V3_SYS=3.32V)"
 		(at 215.9 40.64 0)
@@ -6720,6 +6931,28 @@
 			(justify left bottom)
 		)
 		(uuid "29d54ee4-2d66-4c04-abec-d4cd9ffd3ec4")
+	)
+	(text "ZONE 1: USB1_PWR (USB-A Male Plug 5V/2A Power Only - D+/D- NC, SS34 + SMBJ5.0A -> VCC_5V0_SYS)"
+		(at 35.56 40.64 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "783f6dd4-4bac-45e0-bb6d-e7f10ce5b678")
+	)
+	(text "ZONE 2: USB2_DATA (USB-A Male Plug CarLife OTG - VBUS ISOLATED! 18k/10k -> 1.79V OTG_VBUSDET, 90R Diff)"
+		(at 35.56 167.64 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "9218302f-0999-421d-b38c-a198435efc5e")
 	)
 	(label "USB1_VBUS"
 		(at 95.25 66.04 180)
@@ -7472,16 +7705,6 @@
 		(uuid "cbae1c01-32ed-4782-83d1-aab837dcc459")
 	)
 	(label "USB1_VBUS"
-		(at 66.04 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ca19d273-0e02-4279-9fc9-df922b2f37f3")
-	)
-	(label "USB1_VBUS"
 		(at 81.28 60.96 0)
 		(effects
 			(font
@@ -7490,16 +7713,6 @@
 			(justify left bottom)
 		)
 		(uuid "6251e58f-29ca-4867-b051-708b3033cf56")
-	)
-	(label "USB2_VBUS_ISO"
-		(at 66.04 210.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2c84e564-7a4d-4a19-bf48-28651bd9fd51")
 	)
 	(label "USB2_VBUS_ISO"
 		(at 81.28 203.2 0)
@@ -7511,25 +7724,45 @@
 		)
 		(uuid "6dfd7d68-72c1-4db4-a0c0-8ec8c7ba60b1")
 	)
-	(label "USB2_DM_RAW"
-		(at 66.04 218.44 0)
+	(label "USB1_VBUS"
+		(at 66.04 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "c3a32c97-d230-4347-8481-08e6ef4080a2")
+		(uuid "3c7a9aca-b9d5-41c8-a18b-0af1a8a8987a")
+	)
+	(label "USB2_VBUS_ISO"
+		(at 66.04 212.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "420b2f9d-010f-4284-b18a-c30cd30836da")
+	)
+	(label "USB2_DM_RAW"
+		(at 66.04 214.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "814ebe3f-922d-4fb5-939b-c2f794d74559")
 	)
 	(label "USB2_DP_RAW"
-		(at 66.04 215.9 0)
+		(at 66.04 217.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "60eb3116-0f0d-4b78-a8c6-da237ef057ec")
+		(uuid "6de6ebd4-173c-4d6a-bbd2-c30a251e65e6")
 	)
 	(global_label "VCC_5V0_SYS"
 		(shape input)
@@ -9524,59 +9757,71 @@
 	)
 	(global_label "GND"
 		(shape input)
-		(at 55.88 86.36 0)
+		(at 66.04 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "f034270b-f404-4563-b998-8ebedfb7509a")
+		(uuid "183ac9aa-0aa1-4c31-9b5a-e836a77bcc3d")
 	)
 	(global_label "GND"
 		(shape input)
-		(at 53.34 86.36 0)
+		(at 50.8 87.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "c0c1856c-aae4-43b0-8b41-de067c37c056")
+		(uuid "da3a153e-840d-4983-b0bf-1668ef34eccb")
 	)
 	(global_label "GND"
 		(shape input)
-		(at 55.88 228.6 0)
+		(at 50.8 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "f6b75122-3bfd-458d-ac9a-3234bb2c8407")
+		(uuid "4bf50657-2a4c-48a5-bd26-181509a71e1f")
 	)
 	(global_label "GND"
 		(shape input)
-		(at 53.34 228.6 0)
+		(at 66.04 219.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "f874a64a-0745-4d68-b7ad-6d1c129175c2")
+		(uuid "85039a1b-d576-4bd3-887b-bd4500366e1e")
 	)
-	
-  (text "ZONE 1: USB1_PWR (USB-A Male Plug 5V/2A Power Only - D+/D- NC, SS34 + SMBJ5.0A -> VCC_5V0_SYS)"
-    (at 35.56 40.64 0)
-    (effects (font (size 2 2) (bold yes)) (justify left bottom))
-    (uuid "783f6dd4-4bac-45e0-bb6d-e7f10ce5b678")
-  )
-  (text "ZONE 2: USB2_DATA (USB-A Male Plug CarLife OTG - VBUS ISOLATED! 18k/10k -> 1.79V OTG_VBUSDET, 90R Diff)"
-    (at 35.56 167.64 0)
-    (effects (font (size 2 2) (bold yes)) (justify left bottom))
-    (uuid "9218302f-0999-421d-b38c-a198435efc5e")
-  )(symbol
+	(global_label "GND"
+		(shape input)
+		(at 50.8 229.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "36e28f8c-93e3-4cd2-b322-2885870ca91f")
+	)
+	(global_label "GND"
+		(shape input)
+		(at 50.8 201.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "11777809-39e8-4f40-987c-2465fedf2000")
+	)
+	(symbol
 		(lib_id "Diode:SS34")
 		(at 101.6 66.04 180)
 		(unit 1)
@@ -15835,130 +16080,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:USB_A")
-		(at 55.88 73.66 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0a2ee765-eb54-4f20-b7d0-1ca3133ab087")
-		(property "Reference" "J101"
-			(at 50.8 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "USB1_PWR_5V_PLUG"
-			(at 50.8 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_USB:USB_A_Molex_48037-2200_Horizontal"
-			(at 55.88 73.66 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 55.88 73.66 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "USB Type A connector"
-			(at 55.88 73.66 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "demo2"
-				(path "/2e3b08ff-ad1c-4bd4-ac93-80940af41abe/005e9aa6-77c6-430f-8558-737657c8da88"
-					(reference "J101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:USB_A")
-		(at 55.88 215.9 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "b4420c09-c2ce-4fcf-99fa-742d78d6bc1d")
-		(property "Reference" "J102"
-			(at 50.8 204.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "USB2_DATA_OTG_PLUG"
-			(at 50.8 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_USB:USB_A_Molex_48037-2200_Horizontal"
-			(at 55.88 215.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 55.88 215.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "USB Type A connector"
-			(at 55.88 215.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "demo2"
-				(path "/2e3b08ff-ad1c-4bd4-ac93-80940af41abe/005e9aa6-77c6-430f-8558-737657c8da88"
-					(reference "J102")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 81.28 58.42 0)
 		(unit 1)
@@ -16075,6 +16196,180 @@
 			(project "demo2"
 				(path "/2e3b08ff-ad1c-4bd4-ac93-80940af41abe/005e9aa6-77c6-430f-8558-737657c8da88"
 					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "jlc_parts:U-G-04DD-W-4")
+		(at 55.88 73.66 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0c87dd3c-245d-4272-aa29-00ed8fed4b65")
+		(property "Reference" "J101"
+			(at 55.88 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB1_PWR_C879731"
+			(at 55.88 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "jlc_parts:USB-TH_U-G-04DD-W-4"
+			(at 55.88 73.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/USB-Connectors_Korean-Hroparts-Elec-U-G-04DD-W-4_C879731.html"
+			(at 55.88 73.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 73.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "韩国韩荣"
+			(at 55.88 97.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "U-G-04DD-W-4"
+			(at 55.88 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C879731"
+			(at 55.88 102.87 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "demo2"
+				(path "/2e3b08ff-ad1c-4bd4-ac93-80940af41abe/005e9aa6-77c6-430f-8558-737657c8da88"
+					(reference "J101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "jlc_parts:U-G-04DD-W-4")
+		(at 55.88 215.9 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "577959dc-fb33-40f0-948c-c6b987be53da")
+		(property "Reference" "J102"
+			(at 55.88 199.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB2_DATA_C879731"
+			(at 55.88 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "jlc_parts:USB-TH_U-G-04DD-W-4"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/USB-Connectors_Korean-Hroparts-Elec-U-G-04DD-W-4_C879731.html"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "韩国韩荣"
+			(at 55.88 240.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "U-G-04DD-W-4"
+			(at 55.88 242.57 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C879731"
+			(at 55.88 245.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "demo2"
+				(path "/2e3b08ff-ad1c-4bd4-ac93-80940af41abe/005e9aa6-77c6-430f-8558-737657c8da88"
+					(reference "J102")
 					(unit 1)
 				)
 			)
